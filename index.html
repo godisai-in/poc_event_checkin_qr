@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Event Check-in</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Event Check-in</h1>
+  </header>
+  <main>
+    <p class="note">Practice app. Use made-up names and numbers only.</p>
+    <p id="message" role="status"></p>
+    <section>
+      <h2>At the door</h2>
+      <form id="checkin-form">
+        <label>Code <input name="code" autocomplete="off" required></label>
+        <button>Check in</button>
+      </form>
+      <p id="count"></p>
+    </section>
+    <section>
+      <h2>Guests</h2>
+      <form id="guest-form">
+        <label>Name <input name="name" required></label>
+        <button>Add guest</button>
+      </form>
+      <div id="qr-box" hidden>
+        <strong id="qr-name"></strong>
+        <canvas id="qr" role="img"></canvas>
+      </div>
+      <ul id="guests"></ul>
+    </section>
+  </main>
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/checkin.js"></script>
+  <script src="js/qr.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
