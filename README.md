@@ -40,3 +40,7 @@ A ticket opens the door once. The second time, the app says when the guest came 
 1. Read `SPEC.md`, and then try the examples under "Done means" in the browser.
 2. Change one number in `js/checkin.js` and run the tests. Which one fails, and does its message help? Undo with `git restore .`
 3. Choose an idea from `PLAN.md`. Write its rule into `SPEC.md` first, then ask your agent for it.
+
+## Licence
+
+MIT. You may use, change and share this project, also for your own work. See `LICENSE`.
